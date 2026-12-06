@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects and Lab Archive by DAKSH Raghav — Web, Python, and UI experiments.">
+  <title>Projects | DAKSH Raghav</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Orbitron:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">DAKSH<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="projects.html">Projects</a></li>
+        <li><a href="playground.html">UI Lab</a></li>
+        <li><a class="nav-cta" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-kicker">PROJECT ARCHIVE // 06 BUILDS</p>
+        <h1>My <span class="gradient-text">Projects</span></h1>
+        <p>Filter through my web development labs, Python programs, and futuristic UI experiments. Click "Inspect Specs" on any card for architecture details.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all">All Builds</button>
+          <button class="filter-btn" type="button" data-filter="web">Web / UI</button>
+          <button class="filter-btn" type="button" data-filter="python">Python</button>
+          <button class="filter-btn" type="button" data-filter="lab">Experiments</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="glass-card project-card reveal" data-category="web">
+            <div class="project-visual visual-one"><span>01</span><strong>WEB</strong></div>
+            <div class="project-content">
+              <h3>Futuristic Personal Portfolio</h3>
+              <p>Multi-page cyber-glass portfolio with responsive Grid/Flexbox layouts, custom animations, and live theme switching.</p>
+              <div class="project-meta">
+                <span class="tag">HTML · CSS · JS</span>
+                <button class="inspect-btn" type="button" data-project="portfolio">Inspect Specs →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="python">
+            <div class="project-visual visual-two"><span>02</span><strong>PY</strong></div>
+            <div class="project-content">
+              <h3>Python Practice Suite</h3>
+              <p>Structured collection of beginner-to-intermediate Python programs covering conditionals, loops, recursion, and OOP classes.</p>
+              <div class="project-meta">
+                <span class="tag">Python</span>
+                <button class="inspect-btn" type="button" data-project="python-suite">Inspect Specs →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="lab">
+            <div class="project-visual visual-three"><span>03</span><strong>UI</strong></div>
+            <div class="project-content">
+              <h3>Mini Web Experiments</h3>
+              <p>Interactive layout sandboxes exploring glassmorphism cards, CSS keyframe orbits, and accessible navigation drawers.</p>
+              <div class="project-meta">
+                <span class="tag">HTML · CSS</span>
+                <button class="inspect-btn" type="button" data-project="experiments">Inspect Specs →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="web">
+            <div class="project-visual visual-four"><span>04</span><strong>HUD</strong></div>
+            <div class="project-content">
+              <h3>Cyber Terminal &amp; Theme Lab</h3>
+              <p>Browser-based interactive command shell with custom commands and instant CSS variable accent switching.</p>
+              <div class="project-meta">
+                <span class="tag">JavaScript · CSS</span>
+                <button class="inspect-btn" type="button" data-project="terminal">Inspect Specs →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="python">
+            <div class="project-visual visual-five"><span>05</span><strong>CLI</strong></div>
+            <div class="project-content">
+              <h3>Student Task &amp; Grade CLI</h3>
+              <p>Console utility in Python for tracking B.Tech lab deadlines, calculating GPA averages, and exporting summaries.</p>
+              <div class="project-meta">
+                <span class="tag">Python · CLI</span>
+                <button class="inspect-btn" type="button" data-project="task-cli">Inspect Specs →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="lab">
+            <div class="project-visual visual-six"><span>06</span><strong>GRID</strong></div>
+            <div class="project-content">
+              <h3>Responsive Landing System</h3>
+              <p>Fluid typography and breakpoint-driven component kit designed to adapt cleanly across 375px, 768px, and 1366px viewports.</p>
+              <div class="project-meta">
+                <span class="tag">CSS Grid · A11y</span>
+                <button class="inspect-btn" type="button" data-project="landing-kit">Inspect Specs →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" id="modal-close" aria-label="Close modal">✕</button>
+      <p class="section-kicker" id="modal-tag">TECH SPECS</p>
+      <h2 class="section-title" id="modal-title">Project Title</h2>
+      <p class="section-text" id="modal-desc"></p>
+      <ul class="modal-list" id="modal-highlights"></ul>
+      <a class="button" href="contact.html">Discuss This Build →</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="footer-logo" href="index.html">DAKSH<span>.</span></a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="playground.html">UI Lab</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p>© 2026 DAKSH Raghav. Built with HTML, CSS &amp; JS.</p>
+      <a class="back-to-top" href="#top">Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

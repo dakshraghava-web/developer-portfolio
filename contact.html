@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact DAKSH Raghav for web development collaborations, internships, or questions.">
+  <title>Contact | DAKSH Raghav</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Orbitron:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">DAKSH<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="playground.html">UI Lab</a></li>
+        <li><a class="nav-cta active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-kicker">COMMUNICATION LINK</p>
+        <h1>Contact <span class="gradient-text">Me</span></h1>
+        <p>Have a question, project idea, or collaboration in mind? Send a transmission using the validated form below.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="reveal">
+          <p class="section-kicker">DIRECT CHANNELS</p>
+          <h2 class="section-title">Let's <span>Connect</span></h2>
+          <p class="section-text">I'm actively building my full-stack skills and open to student collaborations, hackathons, and front-end feedback.</p>
+
+          <div class="info-stack">
+            <div class="glass-card info-card">
+              <div>
+                <small>EMAIL</small>
+                <strong>daksh.raghav@example.com</strong>
+              </div>
+              <button class="copy-btn" type="button" data-copy="daksh.raghav@example.com">Copy</button>
+            </div>
+            <div class="glass-card info-card">
+              <div>
+                <small>DEGREE</small>
+                <strong>B.Tech Computer Science &amp; Eng.</strong>
+              </div>
+            </div>
+            <div class="glass-card info-card">
+              <div>
+                <small>STATUS</small>
+                <strong>Open for Web &amp; Python Collabs</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="glass-card contact-form reveal" id="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required minlength="2">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option value="collaboration">Project Collaboration</option>
+            <option value="feedback">Portfolio Feedback</option>
+            <option value="internship">Internship / Opportunity</option>
+            <option value="general">General Question</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required minlength="10"></textarea>
+
+          <button class="button" type="submit" style="margin-top: 0.6rem;">Transmit Message <span aria-hidden="true">→</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="footer-logo" href="index.html">DAKSH<span>.</span></a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="playground.html">UI Lab</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p>© 2026 DAKSH Raghav. Built with HTML, CSS &amp; JS.</p>
+      <a class="back-to-top" href="#top">Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,30 +1,16 @@
-# Daksh Raghav — Developer Portfolio
+# DAKSH Raghav — Futuristic Multi-Page Portfolio
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2025-29
+## Pages & Files
+- `index.html` — Futuristic home page with animated Cyber-Avatar HUD, typing role switcher, telemetry stats, and featured previews.
+- `about.html` — Detailed bio, animated proficiency matrix, and learning timeline.
+- `projects.html` — Filterable 6-project archive with an interactive "Inspect Specs" modal.
+- `playground.html` — Interactive Cyber UI Lab featuring a live terminal shell and persistent accent theme switcher (`Cyber Cyan`, `Neon Coral`, `Quantum Violet`).
+- `contact.html` — Dedicated contact hub with copy-to-clipboard info cards and validated form feedback.
+- `style.css` — Shared futuristic cyber-glass stylesheet with CSS custom properties, Flexbox, Grid, keyframe animations, responsive breakpoints, and `prefers-reduced-motion` support.
+- `script.js` — Lightweight vanilla JavaScript for theme persistence, scroll progress, reveal animations, typing effect, project filtering, modal, terminal, and form feedback.
 
----
+## Run
+Open `index.html` in any modern web browser. Google Fonts (`Orbitron`, `Space Grotesk`, `JetBrains Mono`) load when online and fall back cleanly to system fonts offline.
 
-## Repository Index
-
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| [my_first_repo](https://github.com/dakshraghava-web/my_first_repo) | CSE103 lab — Git, APIs, Shell scripting, Resume | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/dakshraghava-web/developer-portfolio) | This portfolio index | Markdown | Active |
-
----
-
-## Current Skills
-
-Python       [█████░░░░░] 50%
-Linux / Bash [████░░░░░░] 40%
-Git / GitHub [█████░░░░░] 50%
-
----
-
-## Learning Roadmap
-
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
-
-## Progress Tracker
-
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+## Responsive checks
+Tested for mobile (`375px`), tablet (`768px`), and desktop (`1366px+`) viewports.
